@@ -76,6 +76,7 @@
   <script>
     (function () {
       var canvas = document.getElementById("unity-canvas");
+      canvas.addEventListener("contextmenu", function (e) { e.preventDefault(); });
       var overlay = document.getElementById("loading-overlay");
       var fill = document.getElementById("progress-fill");
       var statusText = document.getElementById("loading-status");

@@ -12,10 +12,10 @@ Playable browser build of **Rocket Cars**, ported to Unity WebGL with peer-to-pe
 ## Controls
 - **W / S** — Accelerate / Brake (Pitch in air)
 - **A / D** — Steer
-- **Q / E** — Air Roll
+- **Q / E / Right Click** — Air Roll
+- **F** — Toggle Ball Cam
 - **Left Mouse** — Boost / Rocket
-- **Right Mouse** — Jump
-- **Space** — Toggle Ball Cam
+- **Space** — Jump / Air Flip
 - **Esc** — Pause Menu
 
 ## Tech Stack
