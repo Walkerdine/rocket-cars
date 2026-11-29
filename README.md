@@ -2,7 +2,7 @@
 
 Playable browser build of **Rocket Cars**, ported to Unity WebGL with peer-to-peer WebRTC multiplayer (including browser hosting), public lobbies, and Cloudflare Workers + Realtime TURN signaling.
 
-**[Play in Browser](https://<your-username>.github.io/<repo-name>/)**
+**[Play in Browser](https://walkerdine.github.io/rocket-cars/)**
 
 ## How to Play Together
 1. Click **Play → Host** to start a public match (your room code appears in the top-right corner).
